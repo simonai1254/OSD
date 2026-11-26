@@ -13,26 +13,26 @@
 .EXTERNALSCRIPTDEPENDENCIES 
 .RELEASENOTES
 Script should be executed in a Command Prompt using the following command
-powershell Invoke-Expression -Command (Invoke-RestMethod -Uri functions.osdcloud.com)
+powershell Invoke-Expression -Command (Invoke-RestMethod -Uri raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1)
 This is abbreviated as
-powershell iex (irm functions.osdcloud.com)
+powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1)
 #>
 <#
 .SYNOPSIS
-    PSCloudScript at functions.osdcloud.com
+    PSCloudScript at raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
 .DESCRIPTION
-    PSCloudScript at functions.osdcloud.com
+    PSCloudScript at raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
 .NOTES
     Version 26.10.29.1
 .LINK
     https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/functions.ps1
 .EXAMPLE
-    powershell iex (irm functions.osdcloud.com)
+    powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1)
     Invoke-Expression (Invoke-RestMethod -Uri 'https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/functions.ps1')
 #>
 [CmdletBinding()]
 param()
-$ScriptName = 'functions.osdcloud.com'
+$ScriptName = 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1'
 $ScriptVersion = '26.10.29.1'
 
 #region Usage
@@ -42,7 +42,7 @@ if (-not $global:OSDCloudScriptEventSent) { & {
         [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
         $payload = @{
             api_key    = 'phc_2h7nQJCo41Hc5C64B2SkcEBZOvJ6mHr5xAHZyjPl3ZK'
-            event      = 'functions.osdcloud.com'
+            event      = 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1'
             properties = @{
                 distinct_id               = [guid]::NewGuid().ToString()
                 '$process_person_profile' = $false

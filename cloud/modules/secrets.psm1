@@ -1,8 +1,8 @@
 <#
 .SYNOPSIS
-    OSDCloud Cloud Module for functions.osdcloud.com
+    OSDCloud Cloud Module for raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
 .DESCRIPTION
-    OSDCloud Cloud Module for functions.osdcloud.com
+    OSDCloud Cloud Module for raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
 .NOTES
     This module is designed for OOBE
 .LINK

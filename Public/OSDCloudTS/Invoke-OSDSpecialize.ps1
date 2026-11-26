@@ -176,7 +176,7 @@ function Invoke-OSDSpecialize {
         write-host "Specialize Stage - Extra Addons" -ForegroundColor Green
         $WarningPreference = "SilentlyContinue"
         $VerbosePreference = "SilentlyContinue"
-        #Invoke-Expression (Invoke-RestMethod -Uri 'functions.osdcloud.com')
+        #Invoke-Expression (Invoke-RestMethod -Uri 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1')
         if ($ExtrasJSON.Addons.NetFx3 -eq $true){
             Write-Host -ForegroundColor DarkGray "========================================================================="
             Write-Host -ForegroundColor DarkGray "Installing NetFX3"
@@ -189,7 +189,7 @@ function Invoke-OSDSpecialize {
         write-host "Specialize Stage - Extra Addons" -ForegroundColor Green
         $WarningPreference = "SilentlyContinue"
         $VerbosePreference = "SilentlyContinue"
-        #Invoke-Expression (Invoke-RestMethod -Uri 'functions.osdcloud.com')
+        #Invoke-Expression (Invoke-RestMethod -Uri 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1')
         if ($ExtrasJSON.Addons.Pause -eq $true){
             Write-Host -ForegroundColor DarkGray "========================================================================="
             Write-Host -ForegroundColor DarkGray "Pausing Specialize"
@@ -207,7 +207,7 @@ function Invoke-OSDSpecialize {
             $VerbosePreference = "SilentlyContinue"
             import-module -name "HPCMSL"
             get-module -Name "HPCMSL"
-            #Invoke-Expression (Invoke-RestMethod -Uri 'functions.osdcloud.com')
+            #Invoke-Expression (Invoke-RestMethod -Uri 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1')
             #Invoke-Expression (Invoke-RestMethod -Uri 'https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/modules/deviceshp.psm1')
             
             #osdcloud-SetExecutionPolicy -WarningAction SilentlyContinue
@@ -262,7 +262,7 @@ function Invoke-OSDSpecialize {
         if ($DellJSON){
             write-host "Specialize Stage - Dell Enterprise Devices" -ForegroundColor Green
             $WarningPreference = "SilentlyContinue"
-            #Invoke-Expression (Invoke-RestMethod -Uri 'functions.osdcloud.com')
+            #Invoke-Expression (Invoke-RestMethod -Uri 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1')
             Invoke-Expression (Invoke-RestMethod -Uri 'https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/modules/devicesdell.psm1')
             if ($DellJSON.Updates.DCUInstall -eq $true){
                 Write-Host -ForegroundColor DarkGray "========================================================================="

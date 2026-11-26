@@ -44,7 +44,7 @@ function Connect-OSDCloudAzure {
             New-Item $OSDCloudLogs -ItemType Directory -Force | Out-Null
         }
     }
-    Invoke-Expression -Command (Invoke-RestMethod -Uri functions.osdcloud.com)
+    Invoke-Expression -Command (Invoke-RestMethod -Uri raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1)
     osdcloud-InstallPowerShellModule -Name 'AzureAD'
     osdcloud-InstallPowerShellModule -Name 'Az.Accounts'
     osdcloud-InstallPowerShellModule -Name 'Az.KeyVault'

@@ -855,7 +855,7 @@ function Start-OSDCloudREAzure {
 
     if ($env:SystemDrive -ne 'X:') {
         if (([Security.Principal.WindowsPrincipal] [Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole] 'Administrator')) {
-            Invoke-Expression -Command (Invoke-RestMethod -Uri functions.osdcloud.com)
+            Invoke-Expression -Command (Invoke-RestMethod -Uri raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1)
 
             Connect-OSDCloudAzure
             Get-OSDCloudREAzureResources
