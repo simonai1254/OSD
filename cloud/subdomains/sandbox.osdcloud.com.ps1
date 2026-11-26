@@ -75,7 +75,7 @@ else {
 }
 
 Write-Host -ForegroundColor Green "[+] $ScriptName $ScriptVersion ($WindowsPhase Phase)"
-Invoke-Expression -Command (Invoke-RestMethod -Uri https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions1.ps1)
+Invoke-Expression -Command (Invoke-RestMethod -Uri https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1)
 #endregion
 
 #region Admin Elevation
