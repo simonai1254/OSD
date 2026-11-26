@@ -13,9 +13,9 @@
 .EXTERNALSCRIPTDEPENDENCIES 
 .RELEASENOTES
 Script should be executed in a Command Prompt using the following command
-powershell Invoke-Expression -Command (Invoke-RestMethod -Uri tpm.osdcloud.com)
+powershell Invoke-Expression -Command (Invoke-RestMethod -Uri raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1)
 This is abbreviated as
-powershell iex (irm tpm.osdcloud.com)
+powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1)
 #>
 #Requires -RunAsAdministrator
 <#
@@ -28,7 +28,7 @@ powershell iex (irm tpm.osdcloud.com)
 .LINK
     https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1
 .EXAMPLE
-    powershell iex (irm tpm.osdcloud.com)
+    powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1)
 #>
 [CmdletBinding()]
 param()

@@ -13,21 +13,21 @@
 .EXTERNALSCRIPTDEPENDENCIES 
 .RELEASENOTES
 Script should be executed in a Command Prompt using the following command
-powershell Invoke-Expression -Command (Invoke-RestMethod -Uri azgui.osdcloud.com)
+powershell Invoke-Expression -Command (Invoke-RestMethod -Uri raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/azgui.osdcloud.com.ps1)
 This is abbreviated as
-powershell iex (irm azgui.osdcloud.com)
+powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/azgui.osdcloud.com.ps1)
 #>
 <#
 .SYNOPSIS
-    PSCloudScript at azgui.osdcloud.com
+    PSCloudScript at raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/azgui.osdcloud.com.ps1
 .DESCRIPTION
-    PSCloudScript at azgui.osdcloud.com
+    PSCloudScript at raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/azgui.osdcloud.com.ps1
 .NOTES
     Version 22.9.13.1
 .LINK
     https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/azgui.osdcloud.com.ps1
 .EXAMPLE
-    powershell iex (irm azgui.osdcloud.com)
+    powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/azgui.osdcloud.com.ps1)
 #>
 [CmdletBinding()]
 param()
