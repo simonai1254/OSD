@@ -21,7 +21,7 @@
 .NOTES
     Version 26.10.29.1
 .LINK
-    https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/re.osdcloud.com.ps1
+    https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/re.osdcloud.com.ps1
 .EXAMPLE
 #>
 [CmdletBinding()]

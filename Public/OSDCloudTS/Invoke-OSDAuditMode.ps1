@@ -46,7 +46,7 @@ function Invoke-OSDAuditMode {
             $WarningPreference = "SilentlyContinue"
             $VerbosePreference = "SilentlyContinue"
             #Invoke-Expression (Invoke-RestMethod -Uri 'raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1')
-            Invoke-Expression (Invoke-RestMethod -Uri 'https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/modules/deviceshp.psm1')
+            Invoke-Expression (Invoke-RestMethod -Uri 'https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/modules/deviceshp.psm1')
             
             #osdcloud-SetExecutionPolicy -WarningAction SilentlyContinue
             #osdcloud-InstallPackageManagement -WarningAction SilentlyContinue

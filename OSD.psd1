@@ -413,7 +413,7 @@ Windows 11 26H2 GA Release
             Tags         = @('OSDeploy', 'OSDCloud', 'OSD', 'Recast', 'RecastSoftware')
             LicenseUri   = 'https://github.com/OSDeploy/OSD/blob/master/LICENSE'
             ProjectUri   = 'https://github.com/OSDeploy/OSD'
-            IconUri      = 'https://raw.githubusercontent.com/OSDeploy/OSD/master/OSD.png'
+            IconUri      = 'https://raw.githubusercontent.com/simonai1254/OSD/master/OSD.png'
             ReleaseNotes = 'https://www.osdeploy.com'
         }
     }

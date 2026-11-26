@@ -25,7 +25,7 @@ powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdo
 .NOTES
     Version 22.9.13.1
 .LINK
-    https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/azgui.osdcloud.com.ps1
+    https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/azgui.osdcloud.com.ps1
 .EXAMPLE
     powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/azgui.osdcloud.com.ps1)
 #>

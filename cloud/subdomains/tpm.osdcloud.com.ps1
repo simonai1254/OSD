@@ -26,7 +26,7 @@ powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdo
 .NOTES
     Version 26.10.29.1
 .LINK
-    https://raw.githubusercontent.com/OSDeploy/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1
+    https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1
 .EXAMPLE
     powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/subdomains/tpm.osdcloud.com.ps1)
 #>
