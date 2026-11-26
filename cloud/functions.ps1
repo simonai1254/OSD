@@ -19,9 +19,9 @@ powershell iex (irm raw.githubusercontent.com/simonai1254/OSD/master/cloud/funct
 #>
 <#
 .SYNOPSIS
-    PSCloudScript at raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
+    PSCloudScript at https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
 .DESCRIPTION
-    PSCloudScript at raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
+    PSCloudScript at https://raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
 .NOTES
     Version 26.10.29.1
 .LINK
