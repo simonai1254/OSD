@@ -1,8 +1,8 @@
 <#
 .SYNOPSIS
-    OSDCloud Cloud Module for raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
+    OSDCloud Cloud Module for functions.ps1
 .DESCRIPTION
-    OSDCloud Cloud Module for raw.githubusercontent.com/simonai1254/OSD/master/cloud/functions.ps1
+    OSDCloud Cloud Module for functions.ps1
 .NOTES
     This module is designed to work in WinPE or Full
     This module is for HP Devices and leveraged HP Tools
