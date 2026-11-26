@@ -6,7 +6,7 @@
 .COPYRIGHT (c) 2023 David Segura osdcloud.com. All rights reserved.
 .TAGS OSDeploy OSDCloud WinGet PowerShell
 .LICENSEURI 
-.PROJECTURI https://github.com/OSDeploy/OSD
+.PROJECTURI https://github.com/simonai1254/OSD
 .ICONURI 
 .EXTERNALMODULEDEPENDENCIES 
 .REQUIREDSCRIPTS 

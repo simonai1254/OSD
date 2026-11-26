@@ -6,7 +6,7 @@
 .COPYRIGHT (c) 2022 David Segura osdeploy.com. All rights reserved.
 .TAGS OSDeploy OSDCloud WinPE OOBE Windows AutoPilot
 .LICENSEURI 
-.PROJECTURI https://github.com/OSDeploy/OSD
+.PROJECTURI https://github.com/simonai1254/OSD
 .ICONURI 
 .EXTERNALMODULEDEPENDENCIES 
 .REQUIREDSCRIPTS 
