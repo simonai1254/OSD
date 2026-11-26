@@ -4,8 +4,7 @@
 [![PowerShell Gallery Downloads](https://img.shields.io/powershellgallery/dt/OSD)](https://www.powershellgallery.com/packages/OSD)
 [![License](https://img.shields.io/github/license/OSDeploy/OSD)](LICENSE)
 
-[!WARNING] 
-NOTE: This is a fork created during an outage of osdcloud.com which bricked the scripts. With adopted URLs - nothing else changed - it works again. Use at your own risk.
+> **⚠️ NOTE:** This is a fork created during an outage of osdcloud.com which bricked the scripts. With adopted URLs - nothing else changed - it works again. Use at your own risk.
 
 A PowerShell module for Windows deployment, built around **OSDCloud** — a modern, internet-based OS deployment framework that runs entirely from WinPE.
 
